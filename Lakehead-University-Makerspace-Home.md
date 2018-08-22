@@ -1,0 +1,5 @@
+# Lakehead University Makerspace Wiki
+
+_"If I have seen further it is by standing on the shoulders of Giants." - Isaac Newton, 1675_  
+
+Compiled here are documents outlining procedure related to both Makerspace volunteer and user tasks.
